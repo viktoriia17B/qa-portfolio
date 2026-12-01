@@ -1,0 +1,19 @@
+# Lock files (LibreOffice, MS Office)
+~$*
+.~lock.*
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Gemini / Antigravity local data
+.gemini/
